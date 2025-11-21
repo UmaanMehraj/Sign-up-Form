@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+}
+.left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35%;
+  height: 100vh;
+  background: url(assets/images/bg.jpeg);
+}
+img {
+  width: 8rem;
+  height: 10rem;
+}
+.text {
+  box-sizing: border-box;
+  display: flex;
+  height: 12rem;
+  width: 100%;
+  background-color: black;
+  opacity: 50%;
+  color: white;
+  align-items: center;
+  padding: 3rem;
+}
